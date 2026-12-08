@@ -257,3 +257,6 @@ The existing reviewed offline CRM workflow now includes an optional **third, fai
 
 The [20-task original benchmark catalog](benchmarks/locked-tasks-v1.json), [offline scorer](engineering/competitive-scorecard.mjs) and [adversarial regression suite](test/competitive-scorecard.test.mjs) prepare versioned, budget-bound comparisons with Cursor and Hermes Agent. Six categories cover application creation, maintenance, security, recovery, integrations and accessibility. No models or competitor products are invoked by the scorecard. **No real comparative trials, independent signed QA or superiority claims exist yet**; every output is explicitly marked as self-reported and unverified. [Scope and required evidence](docs/COMPETITIVE_BENCHMARK_HARNESS_20261107.md).
 
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
